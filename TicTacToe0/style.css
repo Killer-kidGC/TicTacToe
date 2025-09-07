@@ -1,0 +1,293 @@
+/* Default for desktops and laptops*/
+#title {
+    text-align: center;
+    font-size: 3rem;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+
+div.game-container {
+    width: 1300px;
+    height: 700px;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 10px 10px 5px; 
+}
+
+
+div.game-container #game-description {
+    color: blue;
+    position: center;
+    top: 10px;
+    text-align: center;
+}
+
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(3, 150px);
+    row-gap: 0px;
+    column-gap: 0px;
+    justify-content: center;
+}
+
+
+.square {
+    width: 150px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    transition-duration: 0.4s;
+    display: flex;
+    border-color: black;
+    text-align: center;
+    font-size: 5rem;
+}
+
+
+.square:hover {
+    background-color: gray;
+}
+
+
+div.game-info #reset {
+    background-color: gray;
+    border-radius: 4px;
+}
+
+
+div.game-info #reset:hover {
+    background-color: white;
+}
+
+
+div.game-info {
+    position: center;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -10px;
+}
+
+
+.options {
+    width: 175px; 
+    height: 25px;  
+    font-size: 15px; 
+}
+
+
+/* Styles of tablets - based off iPad Air */
+@media (max-width: 1190px) {
+
+#title {
+    text-align: center;
+    font-size: 2rem;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+
+div.game-container {
+    width: 1000px;
+    height: 700px;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 10px 10px 5px;
+}
+
+
+div.game-container #game-description {
+    color: blue;
+    position: center;
+    top: 10px;
+    text-align: center;
+}
+
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    row-gap: 0px;
+    column-gap: 0px;
+    justify-content: center;
+}
+
+
+.square {
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    transition-duration: 0.4s;
+    display: flex;
+    border-color: black;
+    text-align: center;
+    font-size: 5rem;
+}
+
+
+.square:hover {
+    background-color: gray;
+}
+
+
+div.game-info #reset {
+    background-color: gray;
+    border-radius: 4px;
+    width: 100px;
+    height: 100px;
+    font-size: 1.5rem;
+}
+
+
+div.game-info #reset:hover {
+    background-color: white;
+}
+
+
+div.game-info {
+    position: center;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -10px;
+}
+
+
+.options {
+    width: 150px; 
+    height: 75px;  
+    font-size: 15px; 
+    font-size: 1.5rem;
+}
+
+}
+
+    
+/* Styles of phones - based off iPhone 12 Pro (vertical)*/
+@media (max-width: 400px) {
+
+    #title {
+        text-align: center;
+        font-size: 1.3rem;
+    }
+
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;   
+    }
+
+
+    div.game-container {
+        width: 350px;
+        height: 800px;
+        background-color: white;
+        border-radius: 25px;
+        box-shadow: 10px 10px 5px;
+    }
+
+
+    div.game-container #game-description {
+        color: blue;
+        position: center;
+        top: 10px;
+        text-align: center;
+    }
+
+
+    .board {
+        display: grid;
+        grid-template-columns: repeat(3, 75px);
+        grid-template-rows: repeat(3, 75px);
+        row-gap: 0px;
+        column-gap: 0px;
+        justify-content: center;
+    }
+
+
+    .square {
+        width: 75px;
+        height: 75px;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        transition-duration: 0.4s;
+        display: flex;
+        border-color: black;
+        text-align: center;
+        font-size: 5rem;
+    }
+
+
+    .square:hover {
+        background-color: gray;
+    }
+
+
+    div.game-info #reset {
+        background-color: gray;
+        border-radius: 4px;
+        width: 100px;
+        height: 100px;
+        font-size: 1.5rem;
+    }
+
+
+    div.game-info #reset:hover {
+        background-color: white;
+    }
+
+
+    div.game-info {
+        position: center;
+    }
+
+
+    .menu {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        top: -10px;
+    }
+
+
+    .options {
+        width: 70px; 
+        height: 40px;  
+        font-size: 15px; 
+        font-size: 0.7rem;
+    }
+
+    }
